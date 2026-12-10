@@ -1,0 +1,6 @@
+{
+  "name": "Akash & Rani — Wedding Invitation",
+  "description": "Together with their families, Akash Ashok Sonawane and Rani Bharat Padolkar joyfully invite you to celebrate their wedding on 11 February 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
