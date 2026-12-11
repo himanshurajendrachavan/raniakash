@@ -1,5 +1,5 @@
 import { memo, useCallback, useEffect, useRef, useState } from 'react';
-import { weddingData } from '../data/weddingData';
+import { ScriptCoupleTitle } from './ScriptCoupleText';
 
 export const Navbar = memo(function Navbar() {
   const [visible, setVisible] = useState(false);
@@ -48,7 +48,7 @@ export const Navbar = memo(function Navbar() {
     <>
       <header id="top-nav" className={`top-nav${visible ? ' visible' : ''}`}>
         <a href="#welcome" className="nav-brand">
-          {weddingData.couple.displayTitle}
+          <ScriptCoupleTitle />
         </a>
         <nav aria-label="Wedding sections">
           <ul className="nav-links">

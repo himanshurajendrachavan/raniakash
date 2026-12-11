@@ -26,10 +26,10 @@ export const weddingData = {
     brideShort: 'Rani',
     displayTitle: 'Akash & Rani',
     groomOfficial: 'Akash Sonawane',
-    brideOfficial: 'Rani Bharat Padolkar',
+    brideOfficial: 'Rani Padolkar',
     groomInvitationName: 'Akash Ashok Sonawane',
     brideInvitationName: 'Rani Bharat Padolkar',
-    formalBanner: 'AKASH SONAWANE & RANI BHARAT PADOLKAR',
+    formalBanner: 'AKASH SONAWANE & RANI PADOLKAR',
   },
   families: {
     groom: {
@@ -151,5 +151,6 @@ export const weddingData = {
     ganeshEmblem: '/src/assets/images/ganesh_emblem_gold_1796879410726.jpg',
     heroBackdrop: '/src/assets/images/heritage_palace_arch_1796878885798.jpg',
     closingBackdrop: '/src/assets/images/editorial_mandap_floral_1796878887736.jpg',
+    monogramLogo: '/assets/aistudio/file_00000000be3482109b76804ea3a673ed_8c9cb9c6.png',
   },
 };

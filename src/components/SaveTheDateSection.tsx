@@ -2,6 +2,7 @@ import { memo, useEffect, useRef, useState } from 'react';
 import { weddingData } from '../data/weddingData';
 import { MonogramEmblem } from './MonogramEmblem';
 import { OrnamentDivider } from './OrnamentDivider';
+import { ScriptCoupleTitle } from './ScriptCoupleText';
 
 interface SaveTheDateSectionProps {
   onScrollUnrolled: () => void;
@@ -177,7 +178,7 @@ export const SaveTheDateSection = memo(function SaveTheDateSection({
           >
             <div className="scroll-closed-preview">
               <p className="font-script gold-solid" style={{ fontSize: '2.35rem' }}>
-                {weddingData.couple.displayTitle} · {weddingData.date.display}
+                <ScriptCoupleTitle /> · {weddingData.date.display}
               </p>
             </div>
             <div className="scroll-content">

@@ -44,3 +44,55 @@ body.doors-locked .lantern-svg,
   .countdown-num{font-size:clamp(1.08rem,4.4vw,1.42rem)}
   .countdown-label{font-size:.5rem;letter-spacing:.06em;margin-top:4px}
 }
+
+.script-cap-a{
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-style:italic;
+  font-weight:600;
+  font-size:0.94em;
+  line-height:inherit;
+  margin-right:0.015em;
+}
+
+.monogram-emblem-img{
+  display:block;
+  aspect-ratio:1 / 1;
+  object-fit:contain;
+  object-position:center;
+  mix-blend-mode:multiply;
+  border:none;
+  border-radius:0;
+  user-select:none;
+  -webkit-user-drag:none;
+}
+
+.hero-monogram.monogram-emblem-img{
+  width:clamp(152px, 38vw, 184px);
+  height:auto;
+  filter:none;
+}
+
+.closing-monogram.monogram-emblem-img{
+  width:clamp(128px, 30vw, 148px);
+  height:auto;
+}
+
+.std-portrait-wrap .monogram-emblem-img{
+  width:106px;
+  height:106px;
+  max-width:100%;
+  max-height:100%;
+  object-fit:contain;
+  object-position:center;
+  border:none;
+  border-radius:0;
+}
+
+.gallery-photo-box .monogram-emblem-img{
+  width:6rem;
+  height:6rem;
+  object-fit:contain;
+  object-position:center;
+}
+
+

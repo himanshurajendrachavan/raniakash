@@ -2,6 +2,7 @@ import { memo } from 'react';
 import { weddingData } from '../data/weddingData';
 import { LanternPair } from './LanternPair';
 import { MonogramEmblem } from './MonogramEmblem';
+import { ScriptCoupleTitle } from './ScriptCoupleText';
 
 interface HeroSectionProps {
   onViewInvitation: () => void;
@@ -76,7 +77,9 @@ export const HeroSection = memo(function HeroSection({
         <p className="hero-mantra">|| Shree Ganeshaya Namah ||</p>
         <MonogramEmblem className="hero-monogram" />
         <p className="hero-kicker">The Wedding Celebration of</p>
-        <h1 className="hero-names gold-text">{weddingData.couple.displayTitle}</h1>
+        <h1 className="hero-names gold-text">
+          <ScriptCoupleTitle />
+        </h1>
         <p className="hero-names-formal">{weddingData.couple.formalBanner}</p>
         <div className="hero-date-pill">{weddingData.date.display}</div>
         <div className="hero-cta-wrap">

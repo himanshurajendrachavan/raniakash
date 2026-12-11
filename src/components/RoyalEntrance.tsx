@@ -1,6 +1,7 @@
 import { memo, useEffect, useRef, useState } from 'react';
 import { weddingData } from '../data/weddingData';
 import { OrnamentDivider } from './OrnamentDivider';
+import { ScriptCoupleTitle } from './ScriptCoupleText';
 
 interface RoyalEntranceProps {
   onOpenStart: () => void;
@@ -157,7 +158,7 @@ export const RoyalEntrance = memo(function RoyalEntrance({
           <p className="entrance-mantras">Together with their families</p>
           <OrnamentDivider style={{ margin: '10px auto' }} />
           <h2 id="entrance-title" className="entrance-script-names gold-text">
-            {weddingData.couple.displayTitle}
+            <ScriptCoupleTitle />
           </h2>
           <p className="entrance-hashtag">Wedding Invitation</p>
           <p className="entrance-sub">

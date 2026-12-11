@@ -2,6 +2,7 @@ import { memo } from 'react';
 import { weddingData } from '../data/weddingData';
 import { LanternPair } from './LanternPair';
 import { MonogramEmblem } from './MonogramEmblem';
+import { ScriptGroomName } from './ScriptCoupleText';
 
 export const InvitationSection = memo(function InvitationSection() {
   return (
@@ -48,7 +49,9 @@ export const InvitationSection = memo(function InvitationSection() {
             />
             <p className="together-label">Together with Their Families</p>
             <div className="person-block">
-              <h2 className="person-name">{weddingData.couple.groomShort}</h2>
+              <h2 className="person-name">
+                <ScriptGroomName />
+              </h2>
               <p className="person-full-formal">
                 {weddingData.couple.groomInvitationName}
               </p>

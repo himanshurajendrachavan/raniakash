@@ -80,7 +80,7 @@ export const ClosingSection = memo(function ClosingSection() {
                 className="font-script gold-solid"
                 style={{ fontSize: '2.1rem', lineHeight: 1.1 }}
               >
-                A &amp; R
+                <span className="script-cap-a">A</span> &amp; R
               </p>
               <p
                 className="font-sans"
