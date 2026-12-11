@@ -15,12 +15,12 @@ export const HeroSection = memo(function HeroSection({
     <section
       id="welcome"
       className="hero-section"
-      data-section-name="The Invitation"
+      data-section-name="शुभमंगल निमंत्रण"
     >
       <div className="hero-bg-wrap">
         <img
           src={weddingData.artwork.heroBackdrop}
-          alt="Heritage floral wedding archway backdrop"
+          alt="फुलांनी सजलेली पारंपरिक विवाह कमान"
           width={1376}
           height={768}
           decoding="async"
@@ -36,8 +36,8 @@ export const HeroSection = memo(function HeroSection({
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         decoding="async"
         className="corner-rose tl"
         aria-hidden="true"
@@ -46,8 +46,8 @@ export const HeroSection = memo(function HeroSection({
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         decoding="async"
         className="corner-rose tr"
         aria-hidden="true"
@@ -56,8 +56,8 @@ export const HeroSection = memo(function HeroSection({
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         decoding="async"
         className="corner-rose bl"
         aria-hidden="true"
@@ -66,17 +66,17 @@ export const HeroSection = memo(function HeroSection({
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         decoding="async"
         className="corner-rose br"
         aria-hidden="true"
         referrerPolicy="no-referrer"
       />
       <div className="hero-panel">
-        <p className="hero-mantra">|| Shree Ganeshaya Namah ||</p>
+        <p className="hero-mantra">|| श्री गणेशाय नमः ||</p>
         <MonogramEmblem className="hero-monogram" />
-        <p className="hero-kicker">The Wedding Celebration of</p>
+        <p className="hero-kicker">शुभमंगल सोहळा</p>
         <h1 className="hero-names gold-text">
           <ScriptCoupleTitle />
         </h1>
@@ -89,7 +89,7 @@ export const HeroSection = memo(function HeroSection({
             type="button"
             onClick={onViewInvitation}
           >
-            <span>VIEW WEDDING INVITATION</span>
+            <span>निमंत्रणपत्रिका पहा</span>
             <svg
               className="hero-cta-arrow"
               width="16"
@@ -111,9 +111,9 @@ export const HeroSection = memo(function HeroSection({
       <a
         href="#invitation"
         className="scroll-indicator"
-        aria-label="Scroll down to read wedding invitation"
+        aria-label="विवाह निमंत्रणपत्रिका वाचण्यासाठी खाली स्क्रोल करा"
       >
-        <span>Scroll Down to Explore</span>
+        <span>पुढे पाहण्यासाठी खाली स्क्रोल करा</span>
         <svg
           className="scroll-chevron"
           viewBox="0 0 24 24"

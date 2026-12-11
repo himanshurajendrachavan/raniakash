@@ -29,7 +29,7 @@ export default function App() {
   const sectionCacheRef = useRef<CachedSection[]>([]);
   const guideStateRef = useRef({
     visible: false,
-    text: 'Next: The Invitation',
+    text: 'पुढील: निमंत्रण',
     targetId: 'invitation',
   });
 
@@ -38,7 +38,7 @@ export default function App() {
   const [toastVisible, setToastVisible] = useState(false);
   const [guideVisible, setGuideVisible] = useState(false);
   const [guideNudge, setGuideNudge] = useState(false);
-  const [guideText, setGuideText] = useState('Next: The Invitation');
+  const [guideText, setGuideText] = useState('पुढील: निमंत्रण');
   const [guideTargetId, setGuideTargetId] = useState('invitation');
 
   const showToast = useCallback((msg: string) => {
@@ -201,7 +201,7 @@ export default function App() {
       );
       sectionCacheRef.current = nodes.map((el) => ({
         id: el.id,
-        label: el.dataset.sectionName || 'Continue',
+        label: el.dataset.sectionName || 'पुढे जा',
         top: el.offsetTop,
         el,
       }));
@@ -222,7 +222,7 @@ export default function App() {
       const prev = guideStateRef.current;
 
       if (nextSection) {
-        const nextText = `Next: ${cache[currentIndex].label}`;
+        const nextText = `पुढील: ${cache[currentIndex].label}`;
         if (!prev.visible) {
           prev.visible = true;
           setGuideVisible(true);
@@ -305,7 +305,7 @@ export default function App() {
     setGuideNudge(true);
     nudgeToastTimerRef.current = window.setTimeout(() => {
       if (!userScrolledRef.current) {
-        showToast('Scroll down or tap "Next" below to read the invitation');
+        showToast('निमंत्रणपत्रिका वाचण्यासाठी खाली स्क्रोल करा किंवा "पुढील" बटणावर स्पर्श करा');
       }
     }, 2200);
   }, [showToast]);
@@ -345,7 +345,7 @@ export default function App() {
         id="scroll-guide-fab"
         className={`scroll-guide-fab${guideVisible ? ' visible' : ''}${guideNudge ? ' nudge' : ''}`}
         type="button"
-        aria-label="Scroll down to next section"
+        aria-label="पुढील विभागाकडे जा"
         onClick={() => {
           userScrolledRef.current = true;
           setGuideNudge(false);

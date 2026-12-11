@@ -54,14 +54,14 @@ export const GallerySection = memo(function GallerySection() {
       <section
         id="our-story"
         className="invite-section gallery-section mandala-bg"
-        data-section-name="Wedding Destination"
+        data-section-name="विवाह स्थळ"
       >
         <div className="section-inner">
           <div className="section-header reveal">
-            <p className="section-eyebrow">Cherished Moments</p>
-            <h2 className="section-title">OUR STORY</h2>
+            <p className="section-eyebrow">अनमोल क्षण</p>
+            <h2 className="section-title">आमची गोष्ट</h2>
             <p className="section-script-sub">
-              Two hearts, one beautiful journey.
+              दोन मने, एक सुंदर प्रवास.
             </p>
             <OrnamentDivider />
           </div>
@@ -73,7 +73,7 @@ export const GallerySection = memo(function GallerySection() {
                 data-gallery-idx={idx}
                 tabIndex={0}
                 role="button"
-                aria-label={`View ${item.slotLabel} in full screen`}
+                aria-label={`${item.slotLabel} पूर्ण आकारात पहा`}
                 onClick={() => openLightbox(idx)}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
@@ -114,14 +114,14 @@ export const GallerySection = memo(function GallerySection() {
                           marginTop: '4px',
                         }}
                       >
-                        Akash &amp; Rani
+                        आकाश आणि राणी
                       </p>
                     </div>
                   )}
                 </div>
                 <figcaption className="gallery-caption-plate">
                   <p className="gallery-caption-text">“{item.caption}”</p>
-                  <p className="gallery-zoom-tag">Tap to view full portrait</p>
+                  <p className="gallery-zoom-tag">पूर्ण छायाचित्र पाहण्यासाठी स्पर्श करा</p>
                 </figcaption>
               </figure>
             ))}
@@ -133,7 +133,7 @@ export const GallerySection = memo(function GallerySection() {
         className={`lightbox-overlay${open ? ' open' : ''}`}
         role="dialog"
         aria-modal="true"
-        aria-label="Couple photo viewer"
+        aria-label="वर-वधू छायाचित्र दर्शन"
         onClick={(e) => {
           if (e.target === e.currentTarget) closeLightbox();
         }}
@@ -142,7 +142,7 @@ export const GallerySection = memo(function GallerySection() {
           id="lightbox-close"
           className="lightbox-close"
           type="button"
-          aria-label="Close photo viewer"
+          aria-label="छायाचित्र दर्शन बंद करा"
           onClick={closeLightbox}
         >
           ×
@@ -151,7 +151,7 @@ export const GallerySection = memo(function GallerySection() {
           id="lightbox-prev"
           className="lightbox-nav lightbox-prev"
           type="button"
-          aria-label="Previous photograph"
+          aria-label="मागील छायाचित्र"
           onClick={() => goTo(activeIdx - 1)}
         >
           <svg
@@ -224,7 +224,7 @@ export const GallerySection = memo(function GallerySection() {
           id="lightbox-next"
           className="lightbox-nav lightbox-next"
           type="button"
-          aria-label="Next photograph"
+          aria-label="पुढील छायाचित्र"
           onClick={() => goTo(activeIdx + 1)}
         >
           <svg
@@ -250,7 +250,7 @@ export const GallerySection = memo(function GallerySection() {
                 key={item.id}
                 type="button"
                 className={`lightbox-dot${idx === activeIdx ? ' active' : ''}`}
-                aria-label={`View photo ${idx + 1}`}
+                aria-label={`छायाचित्र ${idx + 1} पहा`}
                 onClick={() => goTo(idx)}
               />
             ))}

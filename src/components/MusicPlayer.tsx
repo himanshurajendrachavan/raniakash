@@ -154,13 +154,13 @@ export const MusicPlayer = memo(
           rel="noopener noreferrer"
           className="designer-credit-badge"
           title={`${weddingData.branding.designerName} — ${weddingData.branding.designerRole}`}
-          aria-label={`Visit ${weddingData.branding.designerName} (${weddingData.branding.designerRole}) on Instagram`}
+          aria-label={`इंस्टाग्रामवर ${weddingData.branding.designerName} (${weddingData.branding.designerRole}) पहा`}
         >
           <img
             src={weddingData.branding.logoUrl}
             alt={`${weddingData.branding.designerName} — ${weddingData.branding.designerRole}`}
-            width={512}
-            height={387}
+            width={351}
+            height={326}
             className="designer-credit-logo"
             decoding="async"
           />
@@ -170,7 +170,7 @@ export const MusicPlayer = memo(
           className={`music-fab${playing ? ' playing' : ''}`}
           type="button"
           aria-pressed={playing}
-          aria-label="Toggle gentle wedding background music"
+          aria-label="मंगलमय पार्श्वसंगीत सुरू किंवा बंद करा"
           onClick={() => (playing ? pause() : start())}
         >
           <span className="music-bars" aria-hidden="true">
@@ -179,7 +179,7 @@ export const MusicPlayer = memo(
             <span />
           </span>
           <span id="music-label" className="music-label">
-            {playing ? 'Pause Music' : 'Play Music'}
+            {playing ? 'संगीत बंद करा' : 'संगीत सुरू करा'}
           </span>
         </button>
         <audio

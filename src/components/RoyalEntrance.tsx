@@ -62,8 +62,8 @@ export const RoyalEntrance = memo(function RoyalEntrance({
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         decoding="async"
         fetchPriority="high"
         className="entrance-floral tl"
@@ -73,8 +73,8 @@ export const RoyalEntrance = memo(function RoyalEntrance({
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         decoding="async"
         fetchPriority="high"
         className="entrance-floral tr"
@@ -84,8 +84,8 @@ export const RoyalEntrance = memo(function RoyalEntrance({
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         decoding="async"
         fetchPriority="high"
         className="entrance-floral bl"
@@ -95,8 +95,8 @@ export const RoyalEntrance = memo(function RoyalEntrance({
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         decoding="async"
         fetchPriority="high"
         className="entrance-floral br"
@@ -147,20 +147,20 @@ export const RoyalEntrance = memo(function RoyalEntrance({
         <div className="entrance-plaque">
           <img
             src={weddingData.artwork.ganeshEmblem}
-            alt="Shree Ganesh Ji"
-            width={1024}
-            height={1024}
+            alt="श्री गणेशाय नमः"
+            width={686}
+            height={738}
             decoding="sync"
             fetchPriority="high"
             className="entrance-ganesh"
             referrerPolicy="no-referrer"
           />
-          <p className="entrance-mantras">Together with their families</p>
+          <p className="entrance-mantras">आई-वडिलांच्या आणि परिवाराच्या शुभाशीर्वादाने</p>
           <OrnamentDivider style={{ margin: '10px auto' }} />
           <h2 id="entrance-title" className="entrance-script-names gold-text">
             <ScriptCoupleTitle />
           </h2>
-          <p className="entrance-hashtag">Wedding Invitation</p>
+          <p className="entrance-hashtag">शुभमंगल निमंत्रण</p>
           <p className="entrance-sub">
             {weddingData.date.display}
             <br />
@@ -172,7 +172,7 @@ export const RoyalEntrance = memo(function RoyalEntrance({
             type="button"
             onClick={handleOpen}
           >
-            <span>OPEN INVITATION</span>
+            <span>निमंत्रणपत्रिका उघडा</span>
           </button>
         </div>
       </div>

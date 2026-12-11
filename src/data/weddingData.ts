@@ -1,3 +1,10 @@
+import floralCornerImg from '../assets/images/floral_corner_roses_transparent.png';
+import ganeshEmblemImg from '../assets/images/ganpati_transparent.png';
+import heroBackdropImg from '../assets/images/heritage_palace_arch_1796878885798.jpg';
+import closingBackdropImg from '../assets/images/editorial_mandap_floral_1796878887736.jpg';
+import monogramLogoImg from '../assets/images/monogram_ar_transparent.png';
+import designerLogoImg from '../assets/images/designer_logo_transparent.png';
+
 export interface WeddingFunction {
   id: string;
   badge: string;
@@ -22,40 +29,40 @@ export interface GalleryItem {
 
 export const weddingData = {
   couple: {
-    groomShort: 'Akash',
-    brideShort: 'Rani',
-    displayTitle: 'Akash & Rani',
-    groomOfficial: 'Akash Sonawane',
-    brideOfficial: 'Rani Padolkar',
-    groomInvitationName: 'Akash Ashok Sonawane',
-    brideInvitationName: 'Rani Bharat Padolkar',
-    formalBanner: 'AKASH SONAWANE & RANI PADOLKAR',
+    groomShort: 'आकाश',
+    brideShort: 'राणी',
+    displayTitle: 'आकाश आणि राणी',
+    groomOfficial: 'आकाश सोनवणे',
+    brideOfficial: 'राणी पाडोळकर',
+    groomInvitationName: 'आकाश अशोक सोनवणे',
+    brideInvitationName: 'राणी भरत पाडोळकर',
+    formalBanner: 'आकाश सोनवणे व राणी पाडोळकर',
   },
   families: {
     groom: {
-      relation: 'Son of',
-      father: 'Mr. Ashok Omkar Sonawane',
-      mother: 'Mrs. Lakshmi Ashok Sonawane',
+      relation: 'सुपुत्र',
+      father: 'श्री. अशोक ओंकार सोनवणे',
+      mother: 'सौ. लक्ष्मी अशोक सोनवणे',
     },
     bride: {
-      relation: 'Daughter of',
-      father: 'Mr. Bharat Padolkar',
-      mother: 'Mrs. Kavita Bharat Padolkar',
+      relation: 'सुकन्या',
+      father: 'श्री. भरत पाडोळकर',
+      mother: 'सौ. कविता भरत पाडोळकर',
     },
-    closingFamilies: 'Sonawane & Padolkar Families',
+    closingFamilies: 'सोनवणे आणि पाडोळकर परिवार',
   },
   date: {
-    display: '11 February 2027',
-    dayAndDisplay: 'Thursday, 11 February 2027',
-    varmalaLabel: 'VARMALA',
-    varmalaTime: '12:30 PM',
+    display: '११ फेब्रुवारी २०२७',
+    dayAndDisplay: 'गुरुवार, ११ फेब्रुवारी २०२७',
+    varmalaLabel: 'वरमाला सोहळा',
+    varmalaTime: 'दुपारी १२:३० वाजता',
     isoTarget: '2027-02-11T12:30:00+05:30',
   },
   location: {
-    eyebrow: 'Wedding Location',
-    heading: 'THE WEDDING DESTINATION',
-    venueName: 'Sawata Mali Mangal Karyalaya, Kalwadi',
-    venueAddress: 'Sawata Mali Mangal Karyalaya, Kalwadi, Maharashtra 423105',
+    eyebrow: 'विवाह स्थळ',
+    heading: 'शुभमंगल सोहळ्याचे ठिकाण',
+    venueName: 'सावता माळी मंगल कार्यालय, कळवाडी',
+    venueAddress: 'सावता माळी मंगल कार्यालय, कळवाडी, महाराष्ट्र ४२३१०५',
     mapsUrl: 'https://maps.app.goo.gl/kkYE8N3kJ8b86fGj7?g_st=aw',
     coords: [20.5501, 74.7508] as [number, number],
   },
@@ -69,38 +76,38 @@ export const weddingData = {
   functions: [
     {
       id: 'fn-mehendi',
-      badge: 'Celebration I',
-      title: 'MEHENDI',
-      date: '9 February 2027',
-      timeLabel: 'Time',
-      time: '7:00 PM',
+      badge: 'सोहळा पहिला',
+      title: 'मेहंदी सोहळा',
+      date: '९ फेब्रुवारी २०२७',
+      timeLabel: 'वेळ',
+      time: 'सायंकाळी ७:०० वाजता',
       description:
-        'An evening filled with colours, music, laughter and beautiful memories.',
+        'रंग, संगीत, हास्य आणि सुंदर आठवणींनी सजलेली आनंददायी संध्याकाळ.',
       venue: '',
       theme: 'mehendi',
       imageUrl: '',
     },
     {
       id: 'fn-haldi',
-      badge: 'Celebration II',
-      title: 'HALDI',
-      date: '10 February 2027',
-      timeLabel: 'Time',
-      time: '6:30 PM',
-      description: 'A joyful celebration of love, blessings and togetherness.',
+      badge: 'सोहळा दुसरा',
+      title: 'हळदी समारंभ',
+      date: '१० फेब्रुवारी २०२७',
+      timeLabel: 'वेळ',
+      time: 'सायंकाळी ६:३० वाजता',
+      description: 'प्रेम, आशीर्वाद आणि स्नेहाने न्हाऊन निघणारा आनंदाचा सोहळा.',
       venue: '',
       theme: 'haldi',
       imageUrl: '',
     },
     {
       id: 'fn-wedding',
-      badge: 'Celebration III',
-      title: 'WEDDING CEREMONY',
-      date: '11 February 2027',
-      timeLabel: 'Wedding Muhurat',
-      time: '12:30 PM',
+      badge: 'सोहळा तिसरा',
+      title: 'शुभविवाह सोहळा',
+      date: '११ फेब्रुवारी २०२७',
+      timeLabel: 'शुभ मुहूर्त',
+      time: 'दुपारी १२:३० वाजता',
       description:
-        'With the blessings of our families, Akash & Rani begin their beautiful journey together.',
+        'परिवाराच्या शुभाशीर्वादाने आकाश आणि राणी आपल्या सहजीवनाच्या सुंदर प्रवासाला सुरुवात करीत आहेत.',
       venue: '',
       theme: 'wedding',
       imageUrl: '',
@@ -110,47 +117,47 @@ export const weddingData = {
     {
       id: 'gal-1',
       gridClass: 'gal-1',
-      slotLabel: 'Akash & Rani — Portrait 1',
-      caption: 'Together in love and grace.',
+      slotLabel: 'आकाश आणि राणी — छायाचित्र १',
+      caption: 'प्रेम आणि स्नेहात गुंफलेले सुंदर नाते.',
       imageUrl:
         '/assets/aistudio/file_000000008df482109b4e0359955bb584_9438ac30.png',
-      alt: 'Close photograph of Akash and Rani standing together',
+      alt: 'आकाश आणि राणी यांचे एकत्र उभे असलेले छायाचित्र',
     },
     {
       id: 'gal-2',
       gridClass: 'gal-2',
-      slotLabel: 'Akash & Rani — Portrait 2',
-      caption: 'Hand in hand, looking toward forever.',
+      slotLabel: 'आकाश आणि राणी — छायाचित्र २',
+      caption: 'हातात हात गुंफून, नव्या स्वप्नांच्या दिशेने.',
       imageUrl:
         '/assets/aistudio/file_000000009998821093189ca60a4e190e_7d3cfc30.png',
-      alt: 'Full-length photograph of Akash and Rani holding hands and looking at each other',
+      alt: 'आकाश आणि राणी एकमेकांच्या हातात हात धरून पाहतानाचे छायाचित्र',
     },
     {
       id: 'gal-3',
       gridClass: 'gal-3',
-      slotLabel: 'Akash & Rani — Portrait 3',
-      caption: 'Side by side, beginning our new chapter.',
+      slotLabel: 'आकाश आणि राणी — छायाचित्र ३',
+      caption: 'सहजीवनाच्या नव्या अध्यायाची मंगल सुरुवात.',
       imageUrl:
         '/assets/aistudio/file_00000000f8388210af39656cb46f99e1_ef6ecc21.png',
-      alt: 'Photograph of Akash and Rani standing side by side facing the camera',
+      alt: 'आकाश आणि राणी यांचे एकत्रित समोरील छायाचित्र',
     },
   ] as GalleryItem[],
   music: {
-    trackTitle: 'Sunehra – Lost Stories & JAI DHIR',
+    trackTitle: 'सुनेहरा – लॉस्ट स्टोरीज व जय धीर',
     audioUrl: '/assets/aistudio/Lost_Stories___JAI_DHIR_-_Sunehra_2d50f788.mp3',
   },
   branding: {
-    designerName: 'Himanshu Creation',
-    designerRole: 'Graphic Designer',
-    logoUrl: '/assets/aistudio/image_024b065f.png',
+    designerName: 'हिमांशू क्रिएशन',
+    designerRole: 'ग्राफिक डिझायनर',
+    logoUrl: designerLogoImg,
     instagramUrl:
       'https://www.instagram.com/himanshucreationn?lqvp=Z3c1M2F3Y205bHg=',
   },
   artwork: {
-    floralCorner: '/src/assets/images/floral_corner_roses_1796879410187.jpg',
-    ganeshEmblem: '/src/assets/images/ganesh_emblem_gold_1796879410726.jpg',
-    heroBackdrop: '/src/assets/images/heritage_palace_arch_1796878885798.jpg',
-    closingBackdrop: '/src/assets/images/editorial_mandap_floral_1796878887736.jpg',
-    monogramLogo: '/assets/aistudio/file_00000000be3482109b76804ea3a673ed_8c9cb9c6.png',
+    floralCorner: floralCornerImg,
+    ganeshEmblem: ganeshEmblemImg,
+    heroBackdrop: heroBackdropImg,
+    closingBackdrop: closingBackdropImg,
+    monogramLogo: monogramLogoImg,
   },
 };

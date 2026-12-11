@@ -11,9 +11,9 @@ export const MonogramEmblem = memo(function MonogramEmblem({
   return (
     <img
       src={weddingData.artwork.monogramLogo}
-      alt="Akash and Rani floral wedding monogram"
-      width={1254}
-      height={1254}
+      alt="आकाश आणि राणी यांचे फुलांचे शुभमंगल बोधचिन्ह"
+      width={1136}
+      height={1136}
       loading="eager"
       decoding="async"
       fetchPriority="high"

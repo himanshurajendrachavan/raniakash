@@ -8,7 +8,7 @@ export const ClosingSection = memo(function ClosingSection() {
     <section id="closing" className="closing-section" data-section-name="">
       <img
         src={weddingData.artwork.closingBackdrop}
-        alt="Heritage courtyard floral illustration"
+        alt="फुलांनी सजलेल्या पारंपरिक विवाह मंडपाचे दृश्य"
         width={1200}
         height={896}
         className="closing-bg-img"
@@ -20,8 +20,8 @@ export const ClosingSection = memo(function ClosingSection() {
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         loading="lazy"
         decoding="async"
         className="corner-rose tl"
@@ -31,8 +31,8 @@ export const ClosingSection = memo(function ClosingSection() {
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         loading="lazy"
         decoding="async"
         className="corner-rose tr"
@@ -42,8 +42,8 @@ export const ClosingSection = memo(function ClosingSection() {
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         loading="lazy"
         decoding="async"
         className="corner-rose bl"
@@ -53,8 +53,8 @@ export const ClosingSection = memo(function ClosingSection() {
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         loading="lazy"
         decoding="async"
         className="corner-rose br"
@@ -67,7 +67,7 @@ export const ClosingSection = memo(function ClosingSection() {
           {weddingData.portraits.closingPortraitUrl ? (
             <img
               src={weddingData.portraits.closingPortraitUrl}
-              alt="Akash and Rani"
+              alt="आकाश आणि राणी"
               width={1086}
               height={1448}
               loading="eager"
@@ -80,33 +80,31 @@ export const ClosingSection = memo(function ClosingSection() {
                 className="font-script gold-solid"
                 style={{ fontSize: '2.1rem', lineHeight: 1.1 }}
               >
-                <span className="script-cap-a">A</span> &amp; R
+                आ व रा
               </p>
               <p
                 className="font-sans"
                 style={{
                   fontSize: '0.56rem',
-                  letterSpacing: '0.16em',
-                  textTransform: 'uppercase',
+                  letterSpacing: '0.04em',
                   color: 'var(--ink-soft)',
                   marginTop: '8px',
                 }}
               >
-                Couple Photo
-                <br />
-                Placeholder
+                वर-वधू छायाचित्र
               </p>
             </div>
           )}
         </div>
         <h2 className="closing-heading">
-          WE CAN&apos;T WAIT TO CELEBRATE WITH YOU!
+          आपल्या मंगलमय उपस्थितीची आम्ही आतुरतेने वाट पाहत आहोत!
         </h2>
         <p className="closing-note">
-          “We would be delighted to have you as part of our special day.”
+          “आमच्या या आनंदाच्या आणि मंगलमय दिवशी आपली स्नेहपूर्ण उपस्थिती
+          आमच्यासाठी अत्यंत मोलाची आहे.”
         </p>
         <OrnamentDivider />
-        <p className="closing-love">With Love,</p>
+        <p className="closing-love">स्नेहाने,</p>
         <p className="closing-family">{weddingData.couple.displayTitle}</p>
         <p className="closing-hashtag">
           {weddingData.families.closingFamilies} · {weddingData.date.display}
@@ -156,7 +154,7 @@ export const ClosingSection = memo(function ClosingSection() {
               <path d="M12 19V5" />
               <path d="m5 12 7-7 7 7" />
             </svg>
-            <span>BACK TO THE BEGINNING</span>
+            <span>सुरुवातीला परत जा</span>
           </button>
         </div>
       </div>

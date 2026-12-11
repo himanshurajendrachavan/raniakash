@@ -9,15 +9,15 @@ export const InvitationSection = memo(function InvitationSection() {
     <section
       id="invitation"
       className="invite-section invitation-section mandala-bg"
-      data-section-name="Save the Date"
+      data-section-name="तारीख राखीव ठेवा"
     >
       <LanternPair side="left" mode="single-short" />
       <LanternPair side="right" mode="single-short" />
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         loading="lazy"
         decoding="async"
         className="corner-rose bl"
@@ -27,8 +27,8 @@ export const InvitationSection = memo(function InvitationSection() {
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         loading="lazy"
         decoding="async"
         className="corner-rose br"
@@ -40,14 +40,14 @@ export const InvitationSection = memo(function InvitationSection() {
           <div className="mughal-card reveal">
             <img
               src={weddingData.artwork.ganeshEmblem}
-              alt="Golden Ganesh Ji"
-              width={1024}
-              height={1024}
+              alt="सुवर्ण श्री गणेश"
+              width={686}
+              height={738}
               decoding="async"
               className="mughal-ganesh"
               referrerPolicy="no-referrer"
             />
-            <p className="together-label">Together with Their Families</p>
+            <p className="together-label">आपल्या परिवाराच्या स्नेहपूर्ण उपस्थितीत</p>
             <div className="person-block">
               <h2 className="person-name">
                 <ScriptGroomName />
@@ -57,13 +57,13 @@ export const InvitationSection = memo(function InvitationSection() {
               </p>
               <p className="parent-relation">{weddingData.families.groom.relation}</p>
               <p className="parent-names">
-                {weddingData.families.groom.father} &amp;
+                {weddingData.families.groom.father} आणि
                 <br />
                 {weddingData.families.groom.mother}
               </p>
             </div>
             <div className="ornamental-amp-wrap" aria-hidden="true">
-              <span className="ornamental-amp">&amp;</span>
+              <span className="ornamental-amp">व</span>
             </div>
             <div className="person-block">
               <h2 className="person-name">{weddingData.couple.brideShort}</h2>
@@ -72,14 +72,15 @@ export const InvitationSection = memo(function InvitationSection() {
               </p>
               <p className="parent-relation">{weddingData.families.bride.relation}</p>
               <p className="parent-names">
-                {weddingData.families.bride.father} &amp;
+                {weddingData.families.bride.father} आणि
                 <br />
                 {weddingData.families.bride.mother}
               </p>
             </div>
             <p className="blessing-quote">
-              “With the blessings of our families, we joyfully invite you to join us as
-              we begin a beautiful new chapter of love, togetherness and forever.”
+              “वडिलधाऱ्यांच्या आणि परिवाराच्या शुभाशीर्वादाने, प्रेम, आपुलकी आणि
+              सहजीवनाच्या या नव्या मंगल पर्वात सहभागी होण्यासाठी आपणास सस्नेह आग्रहाचे
+              निमंत्रण.”
             </p>
           </div>
           <div className="reveal">
@@ -88,7 +89,7 @@ export const InvitationSection = memo(function InvitationSection() {
                 {weddingData.portraits.invitationPortraitUrl ? (
                   <img
                     src={weddingData.portraits.invitationPortraitUrl}
-                    alt="Illustrated wedding portrait of Akash and Rani in traditional wedding attire"
+                    alt="पारंपरिक विवाह वेशभूषेत आकाश आणि राणी यांचे सुंदर छायाचित्र"
                     width={1086}
                     height={1448}
                     loading="eager"
@@ -108,7 +109,7 @@ export const InvitationSection = memo(function InvitationSection() {
                         marginBottom: '6px',
                       }}
                     >
-                      Couple Portrait Placeholder
+                      वर-वधू छायाचित्र
                     </p>
                     <p
                       className="font-serif"
@@ -118,7 +119,7 @@ export const InvitationSection = memo(function InvitationSection() {
                         color: 'var(--ink-soft)',
                       }}
                     >
-                      Reserved for an official photograph of Akash &amp; Rani
+                      आकाश आणि राणी यांच्या छायाचित्रासाठी राखीव स्थान
                     </p>
                   </div>
                 )}
@@ -126,8 +127,8 @@ export const InvitationSection = memo(function InvitationSection() {
               <img
                 src={weddingData.artwork.floralCorner}
                 alt=""
-                width={1024}
-                height={1024}
+                width={838}
+                height={838}
                 loading="lazy"
                 decoding="async"
                 className="portrait-floral-accent"

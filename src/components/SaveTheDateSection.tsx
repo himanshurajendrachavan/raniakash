@@ -9,14 +9,26 @@ interface SaveTheDateSectionProps {
   onShowToast: (message: string) => void;
 }
 
+const DEVANAGARI_DIGITS = ['०', '१', '२', '३', '४', '५', '६', '७', '८', '९'];
+
+function toDevanagariDigits(value: string) {
+  return value.replace(/\d/g, (digit) => DEVANAGARI_DIGITS[Number(digit)] ?? digit);
+}
+
 function getCountdown(targetIso: string) {
   const target = new Date(targetIso).getTime();
   const diff = Math.max(0, target - Date.now());
   return {
-    days: String(Math.floor(diff / 86400000)).padStart(2, '0'),
-    hours: String(Math.floor((diff / 3600000) % 24)).padStart(2, '0'),
-    mins: String(Math.floor((diff / 60000) % 60)).padStart(2, '0'),
-    secs: String(Math.floor((diff / 1000) % 60)).padStart(2, '0'),
+    days: toDevanagariDigits(String(Math.floor(diff / 86400000)).padStart(2, '0')),
+    hours: toDevanagariDigits(
+      String(Math.floor((diff / 3600000) % 24)).padStart(2, '0')
+    ),
+    mins: toDevanagariDigits(
+      String(Math.floor((diff / 60000) % 60)).padStart(2, '0')
+    ),
+    secs: toDevanagariDigits(
+      String(Math.floor((diff / 1000) % 60)).padStart(2, '0')
+    ),
   };
 }
 
@@ -48,31 +60,31 @@ const CountdownTimer = memo(function CountdownTimer({
     <div
       className="countdown-grid"
       aria-live="polite"
-      aria-label="Countdown to the wedding of Akash and Rani"
+      aria-label="आकाश आणि राणी यांच्या शुभविवाहाची उलटगणती"
     >
       <div className="countdown-box">
         <div id="cd-days" className="countdown-num">
           {countdown.days}
         </div>
-        <div className="countdown-label">Days</div>
+        <div className="countdown-label">दिवस</div>
       </div>
       <div className="countdown-box">
         <div id="cd-hours" className="countdown-num">
           {countdown.hours}
         </div>
-        <div className="countdown-label">Hours</div>
+        <div className="countdown-label">तास</div>
       </div>
       <div className="countdown-box">
         <div id="cd-mins" className="countdown-num">
           {countdown.mins}
         </div>
-        <div className="countdown-label">Minutes</div>
+        <div className="countdown-label">मिनिटे</div>
       </div>
       <div className="countdown-box">
         <div id="cd-secs" className="countdown-num">
           {countdown.secs}
         </div>
-        <div className="countdown-label">Seconds</div>
+        <div className="countdown-label">सेकंद</div>
       </div>
     </div>
   );
@@ -101,7 +113,7 @@ export const SaveTheDateSection = memo(function SaveTheDateSection({
     const ics = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
-      'PRODID:-//Akash & Rani Wedding Invitation//EN',
+      'PRODID:-//आकाश आणि राणी शुभमंगल निमंत्रण//MR',
       'CALSCALE:GREGORIAN',
       'METHOD:PUBLISH',
       'BEGIN:VEVENT',
@@ -109,8 +121,8 @@ export const SaveTheDateSection = memo(function SaveTheDateSection({
       'DTSTAMP:20261209T120000Z',
       'DTSTART;VALUE=DATE:20270211',
       'DTEND;VALUE=DATE:20270212',
-      'SUMMARY:Wedding of Akash & Rani (11 February 2027)',
-      `DESCRIPTION:With the blessings of Sonawane & Padolkar Families, we joyfully invite you to celebrate the wedding of ${weddingData.couple.groomInvitationName} & ${weddingData.couple.brideInvitationName} on ${weddingData.date.display}. Directions: ${weddingData.location.mapsUrl}`,
+      'SUMMARY:आकाश आणि राणी यांचा शुभविवाह (११ फेब्रुवारी २०२७)',
+      `DESCRIPTION:${weddingData.families.closingFamilies} यांच्या शुभाशीर्वादाने, ${weddingData.couple.groomInvitationName} व ${weddingData.couple.brideInvitationName} यांच्या शुभमंगल सोहळ्यास दिनांक ${weddingData.date.display} रोजी आपणास सस्नेह निमंत्रण. मार्गदर्शक नकाशा: ${weddingData.location.mapsUrl}`,
       `LOCATION:${weddingData.location.venueAddress.replace(/,/g, '\\,')}`,
       'END:VEVENT',
       'END:VCALENDAR',
@@ -125,20 +137,20 @@ export const SaveTheDateSection = memo(function SaveTheDateSection({
     link.click();
     document.body.removeChild(link);
     window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-    onShowToast('Wedding event saved to your calendar!');
+    onShowToast('विवाहाची तारीख आपल्या कॅलेंडरमध्ये जतन झाली आहे!');
   };
 
   return (
     <section
       id="save-the-date"
       className="invite-section save-date-section mandala-bg"
-      data-section-name="Wedding Functions"
+      data-section-name="विवाह सोहळे"
     >
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         loading="lazy"
         decoding="async"
         className="corner-rose tl"
@@ -148,8 +160,8 @@ export const SaveTheDateSection = memo(function SaveTheDateSection({
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         loading="lazy"
         decoding="async"
         className="corner-rose tr"
@@ -158,9 +170,9 @@ export const SaveTheDateSection = memo(function SaveTheDateSection({
       />
       <div className="section-inner">
         <div className="section-header reveal">
-          <p className="section-eyebrow">Auspicious Celebration</p>
-          <h2 className="section-title">SAVE THE DATE</h2>
-          <p className="section-script-sub">Unroll the Royal Scroll</p>
+          <p className="section-eyebrow">शुभ सोहळा</p>
+          <h2 className="section-title">तारीख राखीव ठेवा</h2>
+          <p className="section-script-sub">मंगल पत्रिका उघडा</p>
           <OrnamentDivider />
         </div>
         <div className="scroll-stage reveal">
@@ -169,7 +181,7 @@ export const SaveTheDateSection = memo(function SaveTheDateSection({
             className="scroll-instruction"
             style={{ opacity: open ? 0.55 : 1 }}
           >
-            Tap or pull the golden tassel below to unroll
+            पत्रिका उघडण्यासाठी खालील सोन्याचा गोंडा ओढा किंवा स्पर्श करा
           </p>
           <div className="scroll-rod" aria-hidden="true" />
           <div
@@ -177,7 +189,7 @@ export const SaveTheDateSection = memo(function SaveTheDateSection({
             className={`scroll-parchment-shell${open ? ' open' : ''}`}
           >
             <div className="scroll-closed-preview">
-              <p className="font-script gold-solid" style={{ fontSize: '2.35rem' }}>
+              <p className="font-script gold-solid" style={{ fontSize: '2.15rem' }}>
                 <ScriptCoupleTitle /> · {weddingData.date.display}
               </p>
             </div>
@@ -187,7 +199,7 @@ export const SaveTheDateSection = memo(function SaveTheDateSection({
                   {weddingData.portraits.saveTheDatePortraitUrl ? (
                     <img
                       src={weddingData.portraits.saveTheDatePortraitUrl}
-                      alt="Akash and Rani"
+                      alt="आकाश आणि राणी"
                       loading="lazy"
                       decoding="async"
                       referrerPolicy="no-referrer"
@@ -198,11 +210,11 @@ export const SaveTheDateSection = memo(function SaveTheDateSection({
                     </div>
                   )}
                 </div>
-                <h3 className="std-script gold-text">Save the Date</h3>
-                <p className="std-couple">AKASH &amp; RANI</p>
+                <h3 className="std-script gold-text">तारीख लक्षात ठेवा</h3>
+                <p className="std-couple">{weddingData.couple.displayTitle}</p>
                 <div className="std-date-box">
                   <span className="std-date-main">
-                    {weddingData.date.dayAndDisplay.toUpperCase()}
+                    {weddingData.date.dayAndDisplay}
                   </span>
                   <div className="std-varmala-block">
                     <span className="std-varmala-label">
@@ -213,7 +225,7 @@ export const SaveTheDateSection = memo(function SaveTheDateSection({
                     </span>
                   </div>
                   <span className="std-meta">
-                    VENUE: {weddingData.location.venueName.toUpperCase()}
+                    स्थळ: {weddingData.location.venueName}
                   </span>
                 </div>
                 <CountdownTimer targetIso={weddingData.date.isoTarget} />
@@ -238,7 +250,7 @@ export const SaveTheDateSection = memo(function SaveTheDateSection({
                     <line x1="8" y1="2" x2="8" y2="6" />
                     <line x1="3" y1="10" x2="21" y2="10" />
                   </svg>
-                  <span>ADD TO CALENDAR</span>
+                  <span>कॅलेंडरमध्ये जतन करा</span>
                 </button>
               </div>
             </div>
@@ -285,7 +297,7 @@ export const SaveTheDateSection = memo(function SaveTheDateSection({
             <span className="tassel-bead" />
             <span className="tassel-skirt" />
             <span id="tassel-tag" className="tassel-tag">
-              {open ? 'Scroll Unrolled' : 'Pull or Tap Tassel'}
+              {open ? 'पत्रिका उघडली आहे' : 'गोंडा ओढा किंवा स्पर्श करा'}
             </span>
           </button>
         </div>

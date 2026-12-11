@@ -56,7 +56,7 @@ export const LocationSection = memo(function LocationSection({
       L.marker(weddingData.location.coords, { icon })
         .addTo(map)
         .bindPopup(
-          `<strong style="font-family:Cinzel,serif;color:#6E1F2F;">${weddingData.location.venueName}</strong><br/><span style="font-size:12px;">Use "Open in Google Maps" for exact turn-by-turn directions</span>`
+          `<strong style="font-family:'Noto Serif Devanagari',serif;color:#6E1F2F;">${weddingData.location.venueName}</strong><br/><span style="font-size:12px;">अचूक मार्गासाठी "गुगल मॅप्सवर उघडा" वापरा</span>`
         );
 
       return true;
@@ -89,7 +89,7 @@ export const LocationSection = memo(function LocationSection({
       textarea.select();
       try {
         document.execCommand('copy');
-        onShowToast('Venue location copied to clipboard!');
+        onShowToast('विवाह स्थळाचा पत्ता कॉपी केला आहे!');
       } catch {
         onShowToast(weddingData.location.venueName);
       }
@@ -99,7 +99,7 @@ export const LocationSection = memo(function LocationSection({
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard
         .writeText(fullText)
-        .then(() => onShowToast('Venue location copied to clipboard!'))
+        .then(() => onShowToast('विवाह स्थळाचा पत्ता कॉपी केला आहे!'))
         .catch(fallbackCopy);
     } else {
       fallbackCopy();
@@ -110,7 +110,7 @@ export const LocationSection = memo(function LocationSection({
     <section
       id="location"
       className="invite-section location-section mandala-bg"
-      data-section-name="Closing Blessings"
+      data-section-name="स्नेहपूर्ण शुभेच्छा"
     >
       <div className="section-inner">
         <div className="section-header reveal">
@@ -122,8 +122,8 @@ export const LocationSection = memo(function LocationSection({
           <img
             src={weddingData.artwork.floralCorner}
             alt=""
-            width={1024}
-            height={1024}
+            width={838}
+            height={838}
             loading="lazy"
             decoding="async"
             className="corner-rose bl"
@@ -134,8 +134,8 @@ export const LocationSection = memo(function LocationSection({
           <img
             src={weddingData.artwork.floralCorner}
             alt=""
-            width={1024}
-            height={1024}
+            width={838}
+            height={838}
             loading="lazy"
             decoding="async"
             className="corner-rose tr"
@@ -165,7 +165,7 @@ export const LocationSection = memo(function LocationSection({
                 {weddingData.location.venueAddress}
                 <br />
                 <span style={{ fontSize: '1.05rem', fontStyle: 'italic' }}>
-                  Wedding Date: {weddingData.date.display}
+                  विवाह तारीख: {weddingData.date.display}
                 </span>
               </p>
               <div className="location-actions">
@@ -188,7 +188,7 @@ export const LocationSection = memo(function LocationSection({
                   >
                     <polygon points="3 11 22 2 13 21 11 13 3 11" />
                   </svg>
-                  <span>GET DIRECTIONS</span>
+                  <span>दिशानिर्देश पहा</span>
                 </a>
                 <button
                   id="copy-address-btn"
@@ -209,7 +209,7 @@ export const LocationSection = memo(function LocationSection({
                     <rect x="9" y="9" width="13" height="13" rx="2" />
                     <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
                   </svg>
-                  <span>COPY ADDRESS</span>
+                  <span>पत्ता कॉपी करा</span>
                 </button>
               </div>
             </div>
@@ -217,7 +217,7 @@ export const LocationSection = memo(function LocationSection({
               <div
                 id="venue-map"
                 ref={mapElRef}
-                aria-label={`Interactive map of ${weddingData.location.venueName}`}
+                aria-label={`${weddingData.location.venueName} चा नकाशा`}
               />
               <a
                 href={weddingData.location.mapsUrl}
@@ -225,7 +225,7 @@ export const LocationSection = memo(function LocationSection({
                 rel="noopener noreferrer"
                 className="map-click-banner"
               >
-                Open in Google Maps →
+                गुगल मॅप्सवर उघडा →
               </a>
             </div>
           </div>

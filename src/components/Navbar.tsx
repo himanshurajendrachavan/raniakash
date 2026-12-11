@@ -50,22 +50,22 @@ export const Navbar = memo(function Navbar() {
         <a href="#welcome" className="nav-brand">
           <ScriptCoupleTitle />
         </a>
-        <nav aria-label="Wedding sections">
+        <nav aria-label="विवाह निमंत्रण विभाग">
           <ul className="nav-links">
             <li>
-              <a href="#invitation">Invitation</a>
+              <a href="#invitation">निमंत्रण</a>
             </li>
             <li>
-              <a href="#save-the-date">Save the Date</a>
+              <a href="#save-the-date">तारीख राखीव ठेवा</a>
             </li>
             <li>
-              <a href="#functions">Functions</a>
+              <a href="#functions">शुभ सोहळे</a>
             </li>
             <li>
-              <a href="#our-story">Our Story</a>
+              <a href="#our-story">आमची गोष्ट</a>
             </li>
             <li>
-              <a href="#location">Destination</a>
+              <a href="#location">विवाह स्थळ</a>
             </li>
           </ul>
         </nav>
@@ -73,7 +73,7 @@ export const Navbar = memo(function Navbar() {
           id="nav-menu-btn"
           className="nav-menu-btn"
           type="button"
-          aria-label="Toggle menu"
+          aria-label="मेनू उघडा किंवा बंद करा"
           aria-expanded={menuOpen}
           onClick={() => setMenuOpen((prev) => !prev)}
         >
@@ -98,22 +98,22 @@ export const Navbar = memo(function Navbar() {
         aria-hidden={!menuOpen}
       >
         <a href="#welcome" onClick={closeMenu}>
-          Welcome
+          स्वागत
         </a>
         <a href="#invitation" onClick={closeMenu}>
-          The Invitation
+          शुभमंगल निमंत्रण
         </a>
         <a href="#save-the-date" onClick={closeMenu}>
-          Save the Date
+          तारीख राखीव ठेवा
         </a>
         <a href="#functions" onClick={closeMenu}>
-          Wedding Functions
+          विवाह सोहळे
         </a>
         <a href="#our-story" onClick={closeMenu}>
-          Our Story
+          आमची गोष्ट
         </a>
         <a href="#location" onClick={closeMenu}>
-          Wedding Destination
+          विवाह स्थळ
         </a>
       </div>
     </>

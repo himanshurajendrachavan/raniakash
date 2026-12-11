@@ -30,13 +30,13 @@ export const FunctionsSection = memo(function FunctionsSection() {
     <section
       id="functions"
       className="invite-section functions-section mandala-bg"
-      data-section-name="Our Story"
+      data-section-name="आमची गोष्ट"
     >
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         loading="lazy"
         decoding="async"
         className="corner-rose bl"
@@ -46,8 +46,8 @@ export const FunctionsSection = memo(function FunctionsSection() {
       <img
         src={weddingData.artwork.floralCorner}
         alt=""
-        width={1024}
-        height={1024}
+        width={838}
+        height={838}
         loading="lazy"
         decoding="async"
         className="corner-rose br"
@@ -56,10 +56,10 @@ export const FunctionsSection = memo(function FunctionsSection() {
       />
       <div className="section-inner">
         <div className="section-header reveal">
-          <p className="section-eyebrow">Wedding Festivities</p>
-          <h2 className="section-title">The Wedding Celebrations</h2>
+          <p className="section-eyebrow">मंगल सोहळे</p>
+          <h2 className="section-title">विवाह सोहळे</h2>
           <p className="section-script-sub functions-subtitle">
-            Three beautiful celebrations, one unforgettable beginning.
+            तीन मंगल सोहळे, आणि आयुष्यभराची एक सुंदर सुरुवात.
           </p>
           <OrnamentDivider />
         </div>
@@ -68,7 +68,7 @@ export const FunctionsSection = memo(function FunctionsSection() {
             id="fn-carousel"
             className="carousel-stage"
             role="region"
-            aria-label="The Wedding Celebrations carousel"
+            aria-label="विवाह सोहळ्यांची झलक"
             onTouchStart={(e) => {
               touchStartXRef.current = e.changedTouches[0].clientX;
             }}
@@ -94,8 +94,8 @@ export const FunctionsSection = memo(function FunctionsSection() {
                 <img
                   src={weddingData.artwork.floralCorner}
                   alt=""
-                  width={1024}
-                  height={1024}
+                  width={838}
+                  height={838}
                   loading="lazy"
                   decoding="async"
                   className="fn-card-floral bl"
@@ -105,8 +105,8 @@ export const FunctionsSection = memo(function FunctionsSection() {
                 <img
                   src={weddingData.artwork.floralCorner}
                   alt=""
-                  width={1024}
-                  height={1024}
+                  width={838}
+                  height={838}
                   loading="lazy"
                   decoding="async"
                   className="fn-card-floral br"
@@ -135,14 +135,14 @@ export const FunctionsSection = memo(function FunctionsSection() {
                 </div>
                 <div className="fn-details">
                   <p className="fn-detail-row">
-                    <span className="fn-detail-label">Date</span> {fn.date}
+                    <span className="fn-detail-label">तारीख</span> {fn.date}
                   </p>
                   <p className="fn-detail-row">
                     <span className="fn-detail-label">{fn.timeLabel}</span> {fn.time}
                   </p>
                   {fn.venue && (
                     <p className="fn-detail-row">
-                      <span className="fn-detail-label">Venue</span> {fn.venue}
+                      <span className="fn-detail-label">स्थळ</span> {fn.venue}
                     </p>
                   )}
                 </div>
@@ -154,7 +154,7 @@ export const FunctionsSection = memo(function FunctionsSection() {
               id="fn-prev"
               className="carousel-arrow"
               type="button"
-              aria-label="Previous celebration"
+              aria-label="मागील सोहळा"
               onClick={() => step(-1)}
             >
               <svg
@@ -174,7 +174,7 @@ export const FunctionsSection = memo(function FunctionsSection() {
               id="fn-dots"
               className="carousel-dots"
               role="tablist"
-              aria-label="Select ceremony"
+              aria-label="सोहळा निवडा"
             >
               {functionsList.map((fn, idx) => (
                 <button
@@ -192,7 +192,7 @@ export const FunctionsSection = memo(function FunctionsSection() {
               id="fn-next"
               className="carousel-arrow"
               type="button"
-              aria-label="Next celebration"
+              aria-label="पुढील सोहळा"
               onClick={() => step(1)}
             >
               <svg
@@ -210,7 +210,7 @@ export const FunctionsSection = memo(function FunctionsSection() {
             </button>
           </div>
           <p className="swipe-hint">
-            Swipe or tap arrows to view each celebration
+            प्रत्येक सोहळा पाहण्यासाठी बाणांवर क्लिक करा किंवा स्वाइप करा
           </p>
         </div>
       </div>
