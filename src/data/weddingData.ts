@@ -33,10 +33,10 @@ export const weddingData = {
     brideShort: 'राणी',
     displayTitle: 'आकाश आणि राणी',
     groomOfficial: 'आकाश सोनवणे',
-    brideOfficial: 'राणी पाडोळकर',
+    brideOfficial: 'राणी पडोळकर',
     groomInvitationName: 'आकाश अशोक सोनवणे',
-    brideInvitationName: 'राणी भरत पाडोळकर',
-    formalBanner: 'आकाश सोनवणे व राणी पाडोळकर',
+    brideInvitationName: 'राणी भरत पडोळकर',
+    formalBanner: 'आकाश सोनवणे व राणी पडोळकर',
   },
   families: {
     groom: {
@@ -46,10 +46,10 @@ export const weddingData = {
     },
     bride: {
       relation: 'सुकन्या',
-      father: 'श्री. भरत पाडोळकर',
-      mother: 'सौ. कविता भरत पाडोळकर',
+      father: 'श्री. भरत पडोळकर',
+      mother: 'सौ. कविता भरत पडोळकर',
     },
-    closingFamilies: 'सोनवणे आणि पाडोळकर परिवार',
+    closingFamilies: 'सोनवणे आणि पडोळकर परिवार',
   },
   date: {
     display: '११ फेब्रुवारी २०२७',
@@ -63,8 +63,8 @@ export const weddingData = {
     heading: 'शुभमंगल सोहळ्याचे ठिकाण',
     venueName: 'सावता माळी मंगल कार्यालय, कळवाडी',
     venueAddress: 'सावता माळी मंगल कार्यालय, कळवाडी, महाराष्ट्र ४२३१०५',
-    mapsUrl: 'https://maps.app.goo.gl/kkYE8N3kJ8b86fGj7?g_st=aw',
-    coords: [20.5501, 74.7508] as [number, number],
+    mapsUrl: 'https://maps.app.goo.gl/Msb4eGSc6RK85JDb7?g_st=ac',
+    coords: [20.551863, 74.750516] as [number, number],
   },
   portraits: {
     invitationPortraitUrl:
