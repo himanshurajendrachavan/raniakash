@@ -46,7 +46,7 @@ export const weddingData = {
     },
     bride: {
       relation: 'सुकन्या',
-      father: 'श्री. भरत पडोळकर',
+      father: 'श्री. भरत फकीरा पडोळकर',
       mother: 'सौ. कविता भरत पडोळकर',
     },
     closingFamilies: 'सोनवणे आणि पडोळकर परिवार',
@@ -61,8 +61,9 @@ export const weddingData = {
   location: {
     eyebrow: 'विवाह स्थळ',
     heading: 'शुभमंगल सोहळ्याचे ठिकाण',
-    venueName: 'सावता माळी मंगल कार्यालय, कळवाडी',
-    venueAddress: 'सावता माळी मंगल कार्यालय, कळवाडी, महाराष्ट्र ४२३१०५',
+    venueName: 'श्री संत सावता माळी मंगल कार्यालय, कळवाडी',
+    venueAddress:
+      'श्री संत सावता माळी मंगल कार्यालय, कळवाडी, ता. मालेगाव, जि. नाशिक.',
     mapsUrl: 'https://maps.app.goo.gl/Msb4eGSc6RK85JDb7?g_st=ac',
     coords: [20.551863, 74.750516] as [number, number],
   },
@@ -120,7 +121,7 @@ export const weddingData = {
       slotLabel: 'आकाश आणि राणी — छायाचित्र १',
       caption: 'प्रेम आणि स्नेहात गुंफलेले सुंदर नाते.',
       imageUrl:
-        '/assets/aistudio/file_000000008df482109b4e0359955bb584_9438ac30.png',
+        '/assets/aistudio/file_00000000d88882088b85ad196d09ee67_e54cc747.png',
       alt: 'आकाश आणि राणी यांचे एकत्र उभे असलेले छायाचित्र',
     },
     {
@@ -129,7 +130,7 @@ export const weddingData = {
       slotLabel: 'आकाश आणि राणी — छायाचित्र २',
       caption: 'हातात हात गुंफून, नव्या स्वप्नांच्या दिशेने.',
       imageUrl:
-        '/assets/aistudio/file_000000009998821093189ca60a4e190e_7d3cfc30.png',
+        '/assets/aistudio/file_00000000667c8208b81332ce8272f211_e18e168f.png',
       alt: 'आकाश आणि राणी एकमेकांच्या हातात हात धरून पाहतानाचे छायाचित्र',
     },
     {
@@ -138,7 +139,7 @@ export const weddingData = {
       slotLabel: 'आकाश आणि राणी — छायाचित्र ३',
       caption: 'सहजीवनाच्या नव्या अध्यायाची मंगल सुरुवात.',
       imageUrl:
-        '/assets/aistudio/file_00000000f8388210af39656cb46f99e1_ef6ecc21.png',
+        '/assets/aistudio/file_000000004bac82089a3fa049b3e87f7e_6b3a5efd.png',
       alt: 'आकाश आणि राणी यांचे एकत्रित समोरील छायाचित्र',
     },
   ] as GalleryItem[],
