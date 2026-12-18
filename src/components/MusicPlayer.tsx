@@ -148,6 +148,23 @@ export const MusicPlayer = memo(
 
     return (
       <div className="bottom-right-stack">
+        <button
+          id="music-toggle"
+          className={`music-fab${playing ? ' playing' : ''}`}
+          type="button"
+          aria-pressed={playing}
+          aria-label="मंगलमय पार्श्वसंगीत सुरू किंवा बंद करा"
+          onClick={() => (playing ? pause() : start())}
+        >
+          <span className="music-bars" aria-hidden="true">
+            <span />
+            <span />
+            <span />
+          </span>
+          <span id="music-label" className="music-label">
+            {playing ? 'संगीत बंद करा' : 'संगीत सुरू करा'}
+          </span>
+        </button>
         <a
           href={weddingData.branding.instagramUrl}
           target="_blank"
@@ -166,23 +183,6 @@ export const MusicPlayer = memo(
             decoding="async"
           />
         </a>
-        <button
-          id="music-toggle"
-          className={`music-fab${playing ? ' playing' : ''}`}
-          type="button"
-          aria-pressed={playing}
-          aria-label="मंगलमय पार्श्वसंगीत सुरू किंवा बंद करा"
-          onClick={() => (playing ? pause() : start())}
-        >
-          <span className="music-bars" aria-hidden="true">
-            <span />
-            <span />
-            <span />
-          </span>
-          <span id="music-label" className="music-label">
-            {playing ? 'संगीत बंद करा' : 'संगीत सुरू करा'}
-          </span>
-        </button>
         <audio
           id="wedding-audio"
           ref={audioRef}
