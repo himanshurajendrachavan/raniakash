@@ -153,9 +153,10 @@ export const MusicPlayer = memo(
           target="_blank"
           rel="noopener noreferrer"
           className="designer-credit-badge"
-          title={`${weddingData.branding.designerName} — ${weddingData.branding.designerRole}`}
-          aria-label={`इंस्टाग्रामवर ${weddingData.branding.designerName} (${weddingData.branding.designerRole}) पहा`}
+          title={`Designed by ${weddingData.branding.designerName} — ${weddingData.branding.designerRole}`}
+          aria-label={`Designed by ${weddingData.branding.designerName} (${weddingData.branding.designerRole}) — Instagram`}
         >
+          <span className="designer-credit-text">DESIGNED BY</span>
           <img
             src={weddingData.branding.logoUrl}
             alt={`${weddingData.branding.designerName} — ${weddingData.branding.designerRole}`}

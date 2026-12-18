@@ -152,7 +152,7 @@ export const weddingData = {
     designerRole: 'ग्राफिक डिझायनर',
     logoUrl: designerLogoImg,
     instagramUrl:
-      'https://www.instagram.com/himanshucreationn?lqvp=Z3c1M2F3Y205bHg=',
+      'https://www.instagram.com/himanshucreationss?knvt=MWw5bHp6NHpsZnZ0eg==',
   },
   artwork: {
     floralCorner: floralCornerImg,
